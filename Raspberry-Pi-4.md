@@ -11,7 +11,7 @@
 4. Second stage bootloader looks on the SD Card or TFTP server for the appropriate firmware file (start4.elf) and runs it.
 5. Start.elf reads config.txt from boot partition and generates a device tree and kernel command line as configured.
 6. Start.elf starts the platform firmware (Towboot) on the boot partition.
-7. The platform firmware boots the linux kernel, passing the device tree and kernel command line.
+7. The platform firmware boots as configured or selected by the user, passing the device tree and kernel command line.
 
 
 # Network boot
